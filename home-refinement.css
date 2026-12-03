@@ -1,4 +1,10 @@
 /* Homepage refinement: scoped here so case studies retain their existing layout. */
+.home-page .home-college-card{grid-column:1/-1}
+@media(min-width:901px){
+ .home-page .home-college-card{display:grid;grid-template-columns:1.15fr 1fr;min-height:330px}
+ .home-page .home-college-card .home-feature-media{height:100%;min-height:330px}
+ .home-page .home-college-card .home-feature-copy{padding:30px;justify-content:center}
+}
 .home-page .hero-intro{max-width:800px;gap:34px}
 .home-page .hero-intro p{font-size:16px;line-height:1.6}
 .home-page .proof-rail span{font-size:10px;max-width:210px;line-height:1.6;color:#aeaea5}
@@ -173,3 +179,4 @@
  .home-page .closing-links{font-size:13px;gap:18px;margin-top:26px}
  .home-page footer{font-size:10px;line-height:1.6}
 }
+
